@@ -5,6 +5,8 @@ __MACOSX/
 Context/
 laboration_2/
 
+.gitignore
+
 *.pdf
 *.psd
 *.zip
