@@ -63,11 +63,31 @@ blockquote + p {
 @media (min-width: 64rem) {
     header,
     main {
-        max-width: 70ch;
+        max-width: 62rem;
         padding-inline: 2rem;
+    }
+
+    header {
+        display: grid;
+        grid-template-columns: minmax(0, 70ch) 25rem;
+        column-gap: 2rem;
+        align-items: center;
     }
 
     h1 {
         font-size: 2.5rem;
+    }
+
+    header img {
+        grid-column: 2;
+        grid-row: 1 / span 4;
+        margin: 0;
+    }
+
+    main h2,
+    main p,
+    main ul,
+    main blockquote {
+        max-width: 70ch;
     }
 }
