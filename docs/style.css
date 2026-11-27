@@ -59,3 +59,15 @@ blockquote + p {
     margin-top: -1.25rem;
     margin-bottom: 2rem;
 }
+
+@media (min-width: 64rem) {
+    header,
+    main {
+        max-width: 70ch;
+        padding-inline: 2rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+}
