@@ -37,3 +37,16 @@ img {
     display: block;
     margin: 0 0 1rem;
 }
+
+ul {
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+}
+blockquote {
+    margin: 1.5rem 0;
+    padding-left: 1rem;
+    border-left: 0.25rem solid #1a1a1a;
+}
+blockquote p {
+    margin: 0;
+}
